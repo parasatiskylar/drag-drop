@@ -5,8 +5,8 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "start": "set NODE_ENV=production && node server.js",
-    "dev": "set NODE_ENV=development && nodemon server.js"
+    "start": "node init && set NODE_ENV=production && node server.js",
+    "dev": "node init && set NODE_ENV=development && nodemon server.js"
   },
   "author": "",
   "license": "ISC",
